@@ -11,5 +11,5 @@ Java 17
 
 ## Run
 1. Start Kafka server
-2. Run HeimakafkaApplication
-3. Send messages via accessing http://localhost:8080/hello, then check console output for consumption results
+2. Run `DemoApplication`
+3. Send mssages via accessing http://localhost:8080/hello, then check console output for consumption results
