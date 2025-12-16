@@ -5,6 +5,7 @@ Tech Stack
 
 ## Kafka (compatible with server version matching client)
 Spring Boot 3.2.10
+
 Java 17
 
 
